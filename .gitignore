@@ -1,0 +1,52 @@
+# Warcraft 3 Map Files
+*.w3x
+*.w3m
+*.w3n
+*.w3u
+*.w3t
+*.w3a
+*.w3b
+*.w3d
+*.w3q
+*.w3i
+*.w3e
+*.w3s
+*.w3r
+*.w3c
+*.w3h
+*.wts
+*.wtg
+*.wct
+*.wpm
+*.doo
+*.shd
+*.mmp
+*.w3g
+
+# Editor backup files
+*.backup
+*.bak
+*~
+
+# Build folders
+/build/
+/dist/
+/temp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
